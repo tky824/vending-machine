@@ -81,3 +81,5 @@ while True:
 
     elif mode == "2":
         print("編集機能は未実装です")
+
+    # PR用に追加
